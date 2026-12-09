@@ -91,16 +91,39 @@ function Invoke-BootstrapTask {
 function Invoke-AnalyzeTask {
     Import-Module -Name PSScriptAnalyzer -ErrorAction Stop
     $settings = Join-Path -Path $repoRoot -ChildPath 'build/PSScriptAnalyzerSettings.psd1'
-    $findings = foreach ($folder in 'src', 'tools', 'build') {
-        Invoke-ScriptAnalyzer -Path (Join-Path -Path $repoRoot -ChildPath $folder) -Recurse -Settings $settings
+
+    # Analyse fichier par fichier : code (.ps1/.psm1) + manifeste du module. Les .psd1 de données
+    # (configuration, scénarios, captures) ne sont pas des manifestes et ne sont pas analysés.
+    $files = @(foreach ($folder in 'src', 'tools', 'build') {
+            Get-ChildItem -Path (Join-Path -Path $repoRoot -ChildPath $folder) -Include '*.ps1', '*.psm1' -Recurse -File
+        })
+    $files += Get-Item -Path (Join-Path -Path $repoRoot -ChildPath 'build.ps1')
+    $files += Get-Item -Path (Join-Path -Path $repoRoot -ChildPath 'src/ITAdminToolbox/ITAdminToolbox.psd1')
+
+    $findings = New-Object -TypeName System.Collections.Generic.List[object]
+    foreach ($file in $files) {
+        try {
+            foreach ($finding in @(Invoke-ScriptAnalyzer -Path $file.FullName -Settings $settings -ErrorAction Stop)) {
+                $findings.Add($finding)
+            }
+        }
+        catch {
+            # Un plantage de l'analyseur sur un fichier est signalé comme un écart, avec le fichier en cause.
+            $findings.Add([pscustomobject]@{
+                    Severity   = 'Error'
+                    RuleName   = 'AnalyzerCrash'
+                    ScriptName = $file.Name
+                    Line       = 0
+                    Message    = $_.Exception.Message
+                })
+        }
     }
-    $findings += Invoke-ScriptAnalyzer -Path (Join-Path -Path $repoRoot -ChildPath 'build.ps1') -Settings $settings
-    $findings = @($findings | Where-Object { $_ })
+
     if ($findings.Count -gt 0) {
         $findings | Format-Table -Property Severity, RuleName, ScriptName, Line, Message -AutoSize -Wrap | Out-String -Width 200 | Write-Host
         throw "[Analyze] $($findings.Count) écart(s) PSScriptAnalyzer."
     }
-    Write-Host '[Analyze] Aucun écart.' -ForegroundColor Green
+    Write-Host "[Analyze] $($files.Count) fichier(s) analysé(s), aucun écart." -ForegroundColor Green
 }
 
 function Invoke-TestTask {
