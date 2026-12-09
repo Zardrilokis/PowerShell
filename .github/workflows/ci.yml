@@ -25,6 +25,9 @@ jobs:
   test:
     name: Tests Pester (${{ matrix.name }})
     runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: ${{ matrix.shell }}
     strategy:
       fail-fast: false
       matrix:
@@ -41,10 +44,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Outils
-        shell: ${{ matrix.shell }}
         run: ./build.ps1 -Task Bootstrap
       - name: Tests
-        shell: ${{ matrix.shell }}
         run: ./build.ps1 -Task Test -CI
       - name: Résultats
         if: always()
