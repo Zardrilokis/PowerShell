@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vues d'affichage par défaut des objets de la Toolbox (tableaux lisibles en console). -->
+<Configuration>
+  <ViewDefinitions>
+    <View>
+      <Name>ITAdminToolbox.LogEntry</Name>
+      <ViewSelectedBy>
+        <TypeName>ITAdminToolbox.LogEntry</TypeName>
+      </ViewSelectedBy>
+      <TableControl>
+        <TableHeaders>
+          <TableColumnHeader><Label>Timestamp</Label><Width>19</Width></TableColumnHeader>
+          <TableColumnHeader><Label>Level</Label><Width>8</Width></TableColumnHeader>
+          <TableColumnHeader><Label>Component</Label><Width>14</Width></TableColumnHeader>
+          <TableColumnHeader><Label>Function</Label><Width>22</Width></TableColumnHeader>
+          <TableColumnHeader><Label>Message</Label></TableColumnHeader>
+        </TableHeaders>
+        <TableRowEntries>
+          <TableRowEntry>
+            <TableColumnItems>
+              <TableColumnItem><ScriptBlock>if ($_.Timestamp) { $_.Timestamp.ToString('yyyy-MM-dd HH:mm:ss') }</ScriptBlock></TableColumnItem>
+              <TableColumnItem><PropertyName>Level</PropertyName></TableColumnItem>
+              <TableColumnItem><PropertyName>Component</PropertyName></TableColumnItem>
+              <TableColumnItem><PropertyName>Function</PropertyName></TableColumnItem>
+              <TableColumnItem><PropertyName>Message</PropertyName></TableColumnItem>
+            </TableColumnItems>
+          </TableRowEntry>
+        </TableRowEntries>
+      </TableControl>
+    </View>
+    <View>
+      <Name>ITAdminToolbox.ChangeReport</Name>
+      <ViewSelectedBy>
+        <TypeName>ITAdminToolbox.ChangeReport</TypeName>
+      </ViewSelectedBy>
+      <ListControl>
+        <ListEntries>
+          <ListEntry>
+            <ListItems>
+              <ListItem><PropertyName>Target</PropertyName></ListItem>
+              <ListItem><PropertyName>Status</PropertyName></ListItem>
+              <ListItem><Label>Modified</Label><ScriptBlock>$_.Modified -join ', '</ScriptBlock></ListItem>
+              <ListItem><Label>Unchanged</Label><ScriptBlock>$_.Unchanged -join ', '</ScriptBlock></ListItem>
+              <ListItem><Label>Changes</Label><ScriptBlock>($_.Changes | ForEach-Object { '{0}: {1} -> {2}' -f $_.Property, $_.Before, $_.After }) -join [Environment]::NewLine</ScriptBlock></ListItem>
+              <ListItem><PropertyName>Error</PropertyName></ListItem>
+              <ListItem><PropertyName>Mode</PropertyName></ListItem>
+            </ListItems>
+          </ListEntry>
+        </ListEntries>
+      </ListControl>
+    </View>
+  </ViewDefinitions>
+</Configuration>

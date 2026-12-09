@@ -1,0 +1,46 @@
+[
+  {
+    "Id": "10000000-0000-4000-8000-000000000001",
+    "DisplayName": "GG-IT-Admins",
+    "GroupTypes": [],
+    "SecurityEnabled": true,
+    "MailEnabled": false,
+    "MemberCount": 3,
+    "Owners": [
+      "thomas.simon@contoso.demo"
+    ]
+  },
+  {
+    "Id": "10000000-0000-4000-8000-000000000002",
+    "DisplayName": "Équipe Finance",
+    "GroupTypes": [
+      "Unified"
+    ],
+    "SecurityEnabled": false,
+    "MailEnabled": true,
+    "MemberCount": 2,
+    "Owners": [
+      "marc.bernard@contoso.demo"
+    ]
+  },
+  {
+    "Id": "10000000-0000-4000-8000-000000000003",
+    "DisplayName": "GG-VPN-Users",
+    "GroupTypes": [],
+    "SecurityEnabled": true,
+    "MailEnabled": false,
+    "MemberCount": 9,
+    "Owners": []
+  },
+  {
+    "Id": "10000000-0000-4000-8000-000000000004",
+    "DisplayName": "Projet Migration 2025",
+    "GroupTypes": [
+      "Unified"
+    ],
+    "SecurityEnabled": false,
+    "MailEnabled": true,
+    "MemberCount": 0,
+    "Owners": []
+  }
+]

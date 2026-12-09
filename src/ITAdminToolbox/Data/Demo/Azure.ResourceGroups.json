@@ -1,0 +1,37 @@
+[
+  {
+    "Name": "rg-prd-network",
+    "Location": "francecentral",
+    "SubscriptionName": "Contoso-Production",
+    "Tags": {
+      "Env": "prd",
+      "Owner": "IT"
+    },
+    "ResourceCount": 12
+  },
+  {
+    "Name": "rg-prd-app-erp",
+    "Location": "francecentral",
+    "SubscriptionName": "Contoso-Production",
+    "Tags": {
+      "Env": "prd"
+    },
+    "ResourceCount": 8
+  },
+  {
+    "Name": "rg-dev-sandbox",
+    "Location": "westeurope",
+    "SubscriptionName": "Contoso-HorsProd",
+    "Tags": {},
+    "ResourceCount": 3
+  },
+  {
+    "Name": "rg-old-test-2022",
+    "Location": "westeurope",
+    "SubscriptionName": "Contoso-HorsProd",
+    "Tags": {
+      "Env": "test"
+    },
+    "ResourceCount": 0
+  }
+]
