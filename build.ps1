@@ -127,14 +127,15 @@ function Invoke-AnalyzeTask {
 }
 
 function Invoke-TestTask {
+    param([string]$Path, [bool]$IsCI)
     Import-Module -Name Pester -MinimumVersion 5.5.0 -ErrorAction Stop
     $configuration = New-PesterConfiguration
-    $configuration.Run.Path = $(if ($TestPath) { $TestPath } else { Join-Path -Path $repoRoot -ChildPath 'tests' })
+    $configuration.Run.Path = $(if ($Path) { $Path } else { Join-Path -Path $repoRoot -ChildPath 'tests' })
     $configuration.Run.PassThru = $true
     $configuration.Output.Verbosity = 'Detailed'
     $configuration.CodeCoverage.Enabled = $true
     $configuration.CodeCoverage.Path = @(Get-ChildItem -Path (Join-Path $repoRoot 'src') -Filter '*.ps1' -Recurse | ForEach-Object { $_.FullName })
-    if ($CI) {
+    if ($IsCI) {
         $null = New-Item -Path $outDir -ItemType Directory -Force
         $configuration.TestResult.Enabled = $true
         $configuration.TestResult.OutputPath = Join-Path -Path $outDir -ChildPath 'testResults.xml'
@@ -158,7 +159,7 @@ foreach ($name in $Task) {
     switch ($name) {
         'Bootstrap' { Invoke-BootstrapTask }
         'Analyze' { Invoke-AnalyzeTask }
-        'Test' { Invoke-TestTask }
+        'Test' { Invoke-TestTask -Path $TestPath -IsCI $CI.IsPresent }
         'Docs' { Invoke-DocsTask }
     }
 }
