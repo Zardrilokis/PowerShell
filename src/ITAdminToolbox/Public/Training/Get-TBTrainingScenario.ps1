@@ -60,17 +60,17 @@
             continue
         }
 
-        if ($definition.Id -notlike $Id) { continue }
+        if ($definition['Id'] -notlike $Id) { continue }
 
         [pscustomobject]@{
             PSTypeName      = 'ITAdminToolbox.TrainingScenario'
-            Id              = $definition.Id
-            Title           = $definition.Title
-            Level           = $definition.Level
-            DurationMinutes = $definition.DurationMinutes
-            StepCount       = @($definition.Steps).Count
-            Description     = $definition.Description
-            Steps           = @($definition.Steps)
+            Id              = $definition['Id']
+            Title           = $definition['Title']
+            Level           = $definition['Level']
+            DurationMinutes = $definition['DurationMinutes']
+            StepCount       = @($definition['Steps']).Count
+            Description     = $definition['Description']
+            Steps           = @($definition['Steps'])
             Path            = $file.FullName
         }
     }

@@ -21,11 +21,11 @@ Describe 'Format des scénarios' {
             $definition.ContainsKey($key) | Should -BeTrue -Because "la clé $key est obligatoire"
         }
         foreach ($step in $definition.Steps) {
-            $step.Title | Should -Not -BeNullOrEmpty
-            $step.Instruction | Should -Not -BeNullOrEmpty
-            if ($step.Question) {
-                @($step.Choices).Count | Should -BeGreaterThan 1
-                [int]$step.Answer | Should -BeIn (1..@($step.Choices).Count)
+            $step['Title'] | Should -Not -BeNullOrEmpty
+            $step['Instruction'] | Should -Not -BeNullOrEmpty
+            if ($step['Question']) {
+                @($step['Choices']).Count | Should -BeGreaterThan 1
+                [int]$step['Answer'] | Should -BeIn (1..@($step['Choices']).Count)
             }
         }
     }

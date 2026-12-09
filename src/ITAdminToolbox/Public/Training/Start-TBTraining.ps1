@@ -92,8 +92,8 @@
         foreach ($step in $scenario.Steps) {
             $index++
             Write-Host ''
-            Write-Host ("[Étape {0}/{1}] {2}" -f $index, $scenario.StepCount, $step.Title) -ForegroundColor Yellow
-            if ($step.Instruction) { Write-Host "  Consigne : $($step.Instruction)" }
+            Write-Host ("[Étape {0}/{1}] {2}" -f $index, $scenario.StepCount, $step['Title']) -ForegroundColor Yellow
+            if ($step['Instruction']) { Write-Host "  Consigne : $($step['Instruction'])" }
 
             # Choix de l'action (interactif) : exécuter, indice, passer, quitter.
             $action = 'run'
@@ -103,7 +103,7 @@
                     $answer = Read-Host '  [Entrée] exécuter | [i] indice | [s] passer | [q] quitter'
                     switch ($answer) {
                         'i' {
-                            if ($step.Hint) { Write-Host "  Indice : $($step.Hint)" -ForegroundColor DarkYellow }
+                            if ($step['Hint']) { Write-Host "  Indice : $($step['Hint'])" -ForegroundColor DarkYellow }
                             else { Write-Host '  Pas d''indice pour cette étape.' -ForegroundColor DarkGray }
                         }
                         's' { $action = 'skip'; $decided = $true }
@@ -120,15 +120,15 @@
             }
             if ($action -eq 'skip') {
                 $skipped++
-                Write-TBLog -Message "Étape $index passée : $($step.Title)" -Level Info -Component 'Training'
+                Write-TBLog -Message "Étape $index passée : $($step['Title'])" -Level Info -Component 'Training'
                 continue
             }
 
-            if ($step.Command) {
-                Write-Host "  PS> $($step.Command)" -ForegroundColor Green
+            if ($step['Command']) {
+                Write-Host "  PS> $($step['Command'])" -ForegroundColor Green
                 try {
                     # Les commandes proviennent des fichiers de scénario de la Toolbox (données de confiance).
-                    $output = & ([scriptblock]::Create($step.Command)) 2>&1 | Out-String -Width 120
+                    $output = & ([scriptblock]::Create($step['Command'])) 2>&1 | Out-String -Width 120
                     Write-Host $output.TrimEnd()
                 }
                 catch {
@@ -137,28 +137,28 @@
                     Write-TBLog -Message "Erreur à l'étape $index" -Level Warning -Component 'Training' -ErrorRecord $_
                 }
             }
-            if ($step.Explanation) { Write-Host "  À retenir : $($step.Explanation)" -ForegroundColor Cyan }
+            if ($step['Explanation']) { Write-Host "  À retenir : $($step['Explanation'])" -ForegroundColor Cyan }
 
-            if ($step.Question -and -not $NonInteractive) {
+            if ($step['Question'] -and -not $NonInteractive) {
                 $questions++
-                Write-Host "  Question : $($step.Question)" -ForegroundColor Magenta
+                Write-Host "  Question : $($step['Question'])" -ForegroundColor Magenta
                 $choiceIndex = 0
-                foreach ($choice in @($step.Choices)) {
+                foreach ($choice in @($step['Choices'])) {
                     $choiceIndex++
                     Write-Host "    $choiceIndex. $choice"
                 }
                 $reply = Read-Host '  Votre réponse (numéro)'
-                if ([string]$reply -eq [string]$step.Answer) {
+                if ([string]$reply -eq [string]$step['Answer']) {
                     $correct++
                     Write-Host '  Bonne réponse.' -ForegroundColor Green
                 }
                 else {
-                    Write-Host "  Réponse attendue : $($step.Answer)" -ForegroundColor Red
+                    Write-Host "  Réponse attendue : $($step['Answer'])" -ForegroundColor Red
                 }
             }
 
             $completed++
-            Write-TBLog -Message "Étape $index terminée : $($step.Title)" -Level Info -Component 'Training'
+            Write-TBLog -Message "Étape $index terminée : $($step['Title'])" -Level Info -Component 'Training'
         }
     }
     finally {
