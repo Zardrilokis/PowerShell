@@ -1,0 +1,142 @@
+[
+  {
+    "DisplayName": "Julie Martin",
+    "PrimarySmtpAddress": "julie.martin@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 30.9,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "None",
+    "LitigationHoldEnabled": true,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Marc Bernard",
+    "PrimarySmtpAddress": "marc.bernard@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 1.7,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "Active",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Sophie Dubois",
+    "PrimarySmtpAddress": "sophie.dubois@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 13.6,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "None",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Karim Moreau",
+    "PrimarySmtpAddress": "karim.moreau@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 11.1,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "Active",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Claire Laurent",
+    "PrimarySmtpAddress": "claire.laurent@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 35.5,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "None",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Thomas Simon",
+    "PrimarySmtpAddress": "thomas.simon@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 32.6,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "Active",
+    "LitigationHoldEnabled": true,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Inès Michel",
+    "PrimarySmtpAddress": "ines.michel@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 42.9,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "None",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": "externe@gmail.example"
+  },
+  {
+    "DisplayName": "Lucas Lefèvre",
+    "PrimarySmtpAddress": "lucas.lefevre@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 4.6,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "Active",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Emma Garcia",
+    "PrimarySmtpAddress": "emma.garcia@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 20.5,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "None",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Hugo Roux",
+    "PrimarySmtpAddress": "hugo.roux@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 1.9,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "Active",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Léa Fournier",
+    "PrimarySmtpAddress": "lea.fournier@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 10.9,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "None",
+    "LitigationHoldEnabled": true,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Nicolas Girard",
+    "PrimarySmtpAddress": "nicolas.girard@contoso.demo",
+    "RecipientTypeDetails": "UserMailbox",
+    "TotalItemSizeGB": 24.5,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "Active",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Comptabilité",
+    "PrimarySmtpAddress": "compta@contoso.demo",
+    "RecipientTypeDetails": "SharedMailbox",
+    "TotalItemSizeGB": 2.7,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "None",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  },
+  {
+    "DisplayName": "Support IT",
+    "PrimarySmtpAddress": "support@contoso.demo",
+    "RecipientTypeDetails": "SharedMailbox",
+    "TotalItemSizeGB": 7.6,
+    "ProhibitSendQuotaGB": 50,
+    "ArchiveStatus": "None",
+    "LitigationHoldEnabled": false,
+    "ForwardingSmtpAddress": null
+  }
+]

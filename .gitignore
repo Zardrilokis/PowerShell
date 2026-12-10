@@ -1,0 +1,9 @@
+# Sorties de build / tests (résultats Pester, couverture)
+out/
+# Logs locaux éventuels
+*.jsonl
+*.log
+# Éditeurs
+.vscode/*
+!.vscode/settings.json
+.idea/

@@ -1,0 +1,73 @@
+# Intégration continue : analyse statique, tests Pester (Windows PowerShell 5.1, PowerShell 7
+# Windows et Linux) et génération de la documentation. Déclenchée sur chaque push et PR.
+name: CI
+
+on:
+  push:
+    branches: [main, 'claude/**', 'feature/**', 'fix/**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  analyze:
+    name: Analyse PSScriptAnalyzer
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outils
+        shell: pwsh
+        run: ./build.ps1 -Task Bootstrap
+      - name: Analyse
+        shell: pwsh
+        run: ./build.ps1 -Task Analyze
+
+  test:
+    name: Tests Pester (${{ matrix.name }})
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: ${{ matrix.shell }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: PowerShell 7 - Linux
+            os: ubuntu-latest
+            shell: pwsh
+          - name: PowerShell 7 - Windows
+            os: windows-latest
+            shell: pwsh
+          - name: Windows PowerShell 5.1
+            os: windows-latest
+            shell: powershell
+    steps:
+      - uses: actions/checkout@v4
+      - name: Outils
+        run: ./build.ps1 -Task Bootstrap
+      - name: Tests
+        run: ./build.ps1 -Task Test -CI
+      - name: Résultats
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultats-tests-${{ matrix.os }}-${{ matrix.shell }}
+          path: out/
+          if-no-files-found: ignore
+
+  docs:
+    name: Documentation
+    runs-on: windows-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Génération (captures texte, HTML et PNG)
+        shell: pwsh
+        run: ./tools/New-TBDocumentation.ps1 -CaptureFormat Text, Html, Png
+      - name: Documentation générée
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentation
+          path: |
+            docs/versions/
+            docs/dependencies.md

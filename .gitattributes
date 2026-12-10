@@ -1,0 +1,6 @@
+* text=auto
+*.ps1 text
+*.psm1 text
+*.psd1 text
+*.ps1xml text
+*.png binary

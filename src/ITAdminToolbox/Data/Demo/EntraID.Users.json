@@ -1,0 +1,206 @@
+[
+  {
+    "Id": "00000000-0000-4000-8000-000000000001",
+    "DisplayName": "Julie Martin",
+    "UserPrincipalName": "julie.martin@contoso.demo",
+    "Department": "IT",
+    "JobTitle": "Technicien",
+    "City": "Paris",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": false,
+    "LastSignInDateTime": "2026-12-01T00:15:00Z",
+    "CreatedDateTime": "2022-01-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000002",
+    "DisplayName": "Marc Bernard",
+    "UserPrincipalName": "marc.bernard@contoso.demo",
+    "Department": "Finance",
+    "JobTitle": "Comptable",
+    "City": "Lyon",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": true,
+    "LastSignInDateTime": "2026-12-02T01:15:00Z",
+    "CreatedDateTime": "2023-02-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000003",
+    "DisplayName": "Sophie Dubois",
+    "UserPrincipalName": "sophie.dubois@contoso.demo",
+    "Department": "RH",
+    "JobTitle": "Chargé RH",
+    "City": "Lille",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": true,
+    "LastSignInDateTime": "2026-12-03T02:15:00Z",
+    "CreatedDateTime": "2024-03-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000004",
+    "DisplayName": "Karim Moreau",
+    "UserPrincipalName": "karim.moreau@contoso.demo",
+    "Department": "Commercial",
+    "JobTitle": "Commercial",
+    "City": "Nantes",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": false,
+    "LastSignInDateTime": "2026-12-04T03:15:00Z",
+    "CreatedDateTime": "2025-04-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000005",
+    "DisplayName": "Claire Laurent",
+    "UserPrincipalName": "claire.laurent@contoso.demo",
+    "Department": "Direction",
+    "JobTitle": "Directeur",
+    "City": "Bordeaux",
+    "AccountEnabled": false,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": true,
+    "LastSignInDateTime": "2026-12-05T04:15:00Z",
+    "CreatedDateTime": "2022-05-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000006",
+    "DisplayName": "Thomas Simon",
+    "UserPrincipalName": "thomas.simon@contoso.demo",
+    "Department": "Logistique",
+    "JobTitle": "Magasinier",
+    "City": "Paris",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": true,
+    "LastSignInDateTime": "2026-12-06T05:15:00Z",
+    "CreatedDateTime": "2023-06-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000007",
+    "DisplayName": "Inès Michel",
+    "UserPrincipalName": "ines.michel@contoso.demo",
+    "Department": "IT",
+    "JobTitle": "Technicien",
+    "City": "Lyon",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": false,
+    "LastSignInDateTime": "2026-12-07T06:15:00Z",
+    "CreatedDateTime": "2024-07-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000008",
+    "DisplayName": "Lucas Lefèvre",
+    "UserPrincipalName": "lucas.lefevre@contoso.demo",
+    "Department": "Finance",
+    "JobTitle": "Comptable",
+    "City": "Lille",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [],
+    "MfaRegistered": true,
+    "LastSignInDateTime": "2026-12-08T07:15:00Z",
+    "CreatedDateTime": "2025-08-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000009",
+    "DisplayName": "Emma Garcia",
+    "UserPrincipalName": "emma.garcia@contoso.demo",
+    "Department": "RH",
+    "JobTitle": "Chargé RH",
+    "City": "Nantes",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": true,
+    "LastSignInDateTime": "2026-12-01T08:15:00Z",
+    "CreatedDateTime": "2022-09-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000010",
+    "DisplayName": "Hugo Roux",
+    "UserPrincipalName": "hugo.roux@contoso.demo",
+    "Department": "Commercial",
+    "JobTitle": "Commercial",
+    "City": "Bordeaux",
+    "AccountEnabled": false,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": false,
+    "LastSignInDateTime": null,
+    "CreatedDateTime": "2023-01-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000011",
+    "DisplayName": "Léa Fournier",
+    "UserPrincipalName": "lea.fournier@contoso.demo",
+    "Department": "Direction",
+    "JobTitle": "Directeur",
+    "City": "Paris",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": true,
+    "LastSignInDateTime": "2026-12-03T01:15:00Z",
+    "CreatedDateTime": "2024-02-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000012",
+    "DisplayName": "Nicolas Girard",
+    "UserPrincipalName": "nicolas.girard@contoso.demo",
+    "Department": "Logistique",
+    "JobTitle": "Magasinier",
+    "City": "Lyon",
+    "AccountEnabled": true,
+    "UserType": "Member",
+    "AssignedLicenses": [
+      "ENTERPRISEPACK"
+    ],
+    "MfaRegistered": true,
+    "LastSignInDateTime": "2026-12-04T02:15:00Z",
+    "CreatedDateTime": "2025-03-15T10:00:00Z"
+  },
+  {
+    "Id": "00000000-0000-4000-8000-000000000099",
+    "DisplayName": "Prestataire Externe",
+    "UserPrincipalName": "prestataire_partenaire.example#EXT#@contoso.demo",
+    "Department": null,
+    "JobTitle": null,
+    "City": null,
+    "AccountEnabled": true,
+    "UserType": "Guest",
+    "AssignedLicenses": [],
+    "MfaRegistered": false,
+    "LastSignInDateTime": "2025-03-02T08:00:00Z",
+    "CreatedDateTime": "2024-11-20T09:00:00Z"
+  }
+]
