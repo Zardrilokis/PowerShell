@@ -1,0 +1,32 @@
+[
+  {
+    "TimeCreated": "2026-12-10T07:10:00",
+    "TargetUserName": "marc.bernard",
+    "CallerComputerName": "MOBILE-MBERNARD",
+    "DomainController": "DC01.contoso.demo"
+  },
+  {
+    "TimeCreated": "2026-12-10T07:42:00",
+    "TargetUserName": "marc.bernard",
+    "CallerComputerName": "MOBILE-MBERNARD",
+    "DomainController": "DC01.contoso.demo"
+  },
+  {
+    "TimeCreated": "2026-12-10T08:15:00",
+    "TargetUserName": "marc.bernard",
+    "CallerComputerName": "PC-PAR-0043",
+    "DomainController": "DC01.contoso.demo"
+  },
+  {
+    "TimeCreated": "2026-12-09T16:05:00",
+    "TargetUserName": "hugo.fontaine",
+    "CallerComputerName": "SRV-RDS-01",
+    "DomainController": "DC01.contoso.demo"
+  },
+  {
+    "TimeCreated": "2026-12-01T09:30:00",
+    "TargetUserName": "julie.martin",
+    "CallerComputerName": "PC-PAR-0042",
+    "DomainController": "DC01.contoso.demo"
+  }
+]

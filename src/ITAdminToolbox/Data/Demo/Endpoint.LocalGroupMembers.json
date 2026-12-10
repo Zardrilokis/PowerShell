@@ -1,0 +1,172 @@
+[
+  {
+    "ComputerName": "PC-PAR-0042",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "PC-PAR-0042\\Administrateur",
+    "MemberType": "Utilisateur",
+    "MemberSid": "S-1-5-21-40000000-500",
+    "IsLocal": true,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0042",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\Admins du domaine",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-512",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0042",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\GG-Admins-Postes",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-1201",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0043",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "PC-PAR-0043\\Administrateur",
+    "MemberType": "Utilisateur",
+    "MemberSid": "S-1-5-21-40000003-500",
+    "IsLocal": true,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0043",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\Admins du domaine",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-512",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0043",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\GG-Admins-Postes",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-1201",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-LYO-0007",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "PC-LYO-0007\\Administrateur",
+    "MemberType": "Utilisateur",
+    "MemberSid": "S-1-5-21-40000006-500",
+    "IsLocal": true,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-LYO-0007",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\Admins du domaine",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-512",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-LYO-0007",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\GG-Admins-Postes",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-1201",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "SRV-RDS-01\\Administrateur",
+    "MemberType": "Utilisateur",
+    "MemberSid": "S-1-5-21-40000009-500",
+    "IsLocal": true,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\Admins du domaine",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-512",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\GG-Admins-Postes",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-1201",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0043",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "CONTOSO\\marc.bernard",
+    "MemberType": "Utilisateur",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-1110",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-LYO-0007",
+    "Group": "Administrateurs",
+    "GroupSid": "S-1-5-32-544",
+    "Member": "PC-LYO-0007\\support",
+    "MemberType": "Utilisateur",
+    "MemberSid": "S-1-5-21-40000099-1001",
+    "IsLocal": true,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "Group": "Utilisateurs du Bureau à distance",
+    "GroupSid": "S-1-5-32-555",
+    "Member": "CONTOSO\\GG-Support-N2",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-1203",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "Group": "Utilisateurs du Bureau à distance",
+    "GroupSid": "S-1-5-32-555",
+    "Member": "CONTOSO\\Utilisateurs du domaine",
+    "MemberType": "Groupe",
+    "MemberSid": "S-1-5-21-1000000000-2000000000-3000000000-513",
+    "IsLocal": false,
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0099",
+    "Group": null,
+    "GroupSid": "S-1-5-32-544",
+    "Member": null,
+    "MemberType": null,
+    "MemberSid": null,
+    "IsLocal": null,
+    "Status": "Injoignable : le serveur RPC n'est pas disponible."
+  }
+]

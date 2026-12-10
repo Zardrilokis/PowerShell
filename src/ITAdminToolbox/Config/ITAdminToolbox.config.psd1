@@ -22,7 +22,11 @@
 
     Demo     = @{
         # Dossier des jeux de données factices. Vide = Data\Demo du module.
-        DataPath = ''
+        DataPath      = ''
+        # Date « aujourd'hui » utilisée par les audits en mode Demo / Training : les jeux
+        # factices restent cohérents (mêmes anomalies) quelle que soit la date réelle.
+        # Vide = date du jour.
+        ReferenceDate = '2026-12-10T09:00:00'
     }
 
     Training = @{

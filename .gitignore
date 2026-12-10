@@ -7,3 +7,6 @@ out/
 .vscode/*
 !.vscode/settings.json
 .idea/
+# Dossiers privés locaux (analyses, inventaires, rapports d'audit) : jamais sur GitHub
+_prive/
+Audits/

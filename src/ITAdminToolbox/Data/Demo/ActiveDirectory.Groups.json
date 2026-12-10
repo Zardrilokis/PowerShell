@@ -1,0 +1,115 @@
+[
+  {
+    "Name": "Admins du domaine",
+    "SamAccountName": "Admins du domaine",
+    "GroupScope": "Global",
+    "GroupCategory": "Security",
+    "Description": "Administrateurs désignés du domaine",
+    "ManagedBy": null,
+    "Members": [
+      "CN=Administrateur,CN=Users,DC=contoso,DC=demo",
+      "CN=Admin Julie Martin,OU=Administrateurs,DC=contoso,DC=demo",
+      "CN=GG-Admins-Delegues,OU=Groupes,DC=contoso,DC=demo"
+    ],
+    "WhenCreated": "2022-05-01T09:00:00",
+    "DistinguishedName": "CN=Admins du domaine,CN=Users,DC=contoso,DC=demo"
+  },
+  {
+    "Name": "GG-Admins-Delegues",
+    "SamAccountName": "GG-Admins-Delegues",
+    "GroupScope": "Global",
+    "GroupCategory": "Security",
+    "Description": "Délégation d'administration (support)",
+    "ManagedBy": "CN=Julie Martin,OU=Utilisateurs,OU=Paris,DC=contoso,DC=demo",
+    "Members": [
+      "CN=GG-Support-N2,OU=Groupes,DC=contoso,DC=demo",
+      "CN=Luc Garnier,CN=Users,DC=contoso,DC=demo"
+    ],
+    "WhenCreated": "2022-05-01T09:00:00",
+    "DistinguishedName": "CN=GG-Admins-Delegues,OU=Groupes,DC=contoso,DC=demo"
+  },
+  {
+    "Name": "GG-Support-N2",
+    "SamAccountName": "GG-Support-N2",
+    "GroupScope": "Global",
+    "GroupCategory": "Security",
+    "Description": "Techniciens support niveau 2",
+    "ManagedBy": "CN=Julie Martin,OU=Utilisateurs,OU=Paris,DC=contoso,DC=demo",
+    "Members": [
+      "CN=Hugo Fontaine,OU=Utilisateurs,OU=Lyon,DC=contoso,DC=demo",
+      "CN=GG-Admins-Delegues,OU=Groupes,DC=contoso,DC=demo"
+    ],
+    "WhenCreated": "2022-05-01T09:00:00",
+    "DistinguishedName": "CN=GG-Support-N2,OU=Groupes,DC=contoso,DC=demo"
+  },
+  {
+    "Name": "GG-Admins-Postes",
+    "SamAccountName": "GG-Admins-Postes",
+    "GroupScope": "Global",
+    "GroupCategory": "Security",
+    "Description": "Administrateurs locaux des postes",
+    "ManagedBy": null,
+    "Members": [
+      "CN=Admin Julie Martin,OU=Administrateurs,DC=contoso,DC=demo",
+      "CN=Hugo Fontaine,OU=Utilisateurs,OU=Lyon,DC=contoso,DC=demo"
+    ],
+    "WhenCreated": "2022-05-01T09:00:00",
+    "DistinguishedName": "CN=GG-Admins-Postes,OU=Groupes,DC=contoso,DC=demo"
+  },
+  {
+    "Name": "GG-Finance",
+    "SamAccountName": "GG-Finance",
+    "GroupScope": "Global",
+    "GroupCategory": "Security",
+    "Description": "Accès aux partages Finance",
+    "ManagedBy": "CN=Marc Bernard,OU=Utilisateurs,OU=Paris,DC=contoso,DC=demo",
+    "Members": [
+      "CN=Marc Bernard,OU=Utilisateurs,OU=Paris,DC=contoso,DC=demo",
+      "CN=Emma Lambert,OU=Utilisateurs,OU=Paris,DC=contoso,DC=demo",
+      "CN=GG-Finance-Externes,OU=Groupes,DC=contoso,DC=demo"
+    ],
+    "WhenCreated": "2022-05-01T09:00:00",
+    "DistinguishedName": "CN=GG-Finance,OU=Groupes,DC=contoso,DC=demo"
+  },
+  {
+    "Name": "GG-Finance-Externes",
+    "SamAccountName": "GG-Finance-Externes",
+    "GroupScope": "Global",
+    "GroupCategory": "Security",
+    "Description": "Prestataires du service Finance",
+    "ManagedBy": "CN=Marc Bernard,OU=Utilisateurs,OU=Paris,DC=contoso,DC=demo",
+    "Members": [
+      "CN=Paul Lefèvre (EXT),OU=Prestataires,DC=contoso,DC=demo",
+      "CN=Nina Roux (EXT),OU=Prestataires,DC=contoso,DC=demo",
+      "CN=S-1-5-21-1000000000-2000000000-3000000000-1105,CN=ForeignSecurityPrincipals,DC=contoso,DC=demo"
+    ],
+    "WhenCreated": "2022-05-01T09:00:00",
+    "DistinguishedName": "CN=GG-Finance-Externes,OU=Groupes,DC=contoso,DC=demo"
+  },
+  {
+    "Name": "GG-Projet-Ancien",
+    "SamAccountName": "GG-Projet-Ancien",
+    "GroupScope": "Global",
+    "GroupCategory": "Security",
+    "Description": null,
+    "ManagedBy": null,
+    "Members": [],
+    "WhenCreated": "2022-05-01T09:00:00",
+    "DistinguishedName": "CN=GG-Projet-Ancien,OU=Groupes,DC=contoso,DC=demo"
+  },
+  {
+    "Name": "DL-Agence-Lyon",
+    "SamAccountName": "DL-Agence-Lyon",
+    "GroupScope": "Universal",
+    "GroupCategory": "Distribution",
+    "Description": "Liste de diffusion agence de Lyon",
+    "ManagedBy": null,
+    "Members": [
+      "CN=Léa Chevalier,OU=Utilisateurs,OU=Lyon,DC=contoso,DC=demo",
+      "CN=Hugo Fontaine,OU=Utilisateurs,OU=Lyon,DC=contoso,DC=demo",
+      "CN=Thomas Petit,OU=Utilisateurs,OU=Lyon,DC=contoso,DC=demo"
+    ],
+    "WhenCreated": "2022-05-01T09:00:00",
+    "DistinguishedName": "CN=DL-Agence-Lyon,OU=Groupes,DC=contoso,DC=demo"
+  }
+]
