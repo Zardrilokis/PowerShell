@@ -1,0 +1,173 @@
+[
+  {
+    "ComputerName": "PC-PAR-0042",
+    "Domain": "contoso.demo",
+    "Manufacturer": "HP",
+    "Model": "EliteBook 840 G10",
+    "SerialNumber": "CZC0000042",
+    "BiosVersion": "V70 Ver. 01.06.00",
+    "OSCaption": "Microsoft Windows 11 Entreprise",
+    "OSVersion": "10.0.26100",
+    "OSBuild": "26100",
+    "OSInstallDate": "2025-02-10T10:00:00",
+    "LastBootUpTime": "2026-12-09T07:55:00",
+    "CpuName": "Intel(R) Core(TM) i5-1345U",
+    "CpuCores": 10,
+    "MemoryGB": 16,
+    "Disks": [
+      {
+        "Drive": "C:",
+        "SizeGB": 476.3,
+        "FreeGB": 212.4
+      }
+    ],
+    "IPv4Addresses": [
+      "192.0.2.42"
+    ],
+    "LastHotfixId": "KB5070001",
+    "LastHotfixDate": "2026-11-20T00:00:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0043",
+    "Domain": "contoso.demo",
+    "Manufacturer": "HP",
+    "Model": "EliteBook 840 G10",
+    "SerialNumber": "CZC0000043",
+    "BiosVersion": "V70 Ver. 01.06.00",
+    "OSCaption": "Microsoft Windows 11 Entreprise",
+    "OSVersion": "10.0.26100",
+    "OSBuild": "26100",
+    "OSInstallDate": "2025-02-10T11:00:00",
+    "LastBootUpTime": "2026-12-08T07:50:00",
+    "CpuName": "Intel(R) Core(TM) i5-1345U",
+    "CpuCores": 10,
+    "MemoryGB": 16,
+    "Disks": [
+      {
+        "Drive": "C:",
+        "SizeGB": 237.9,
+        "FreeGB": 14.2
+      }
+    ],
+    "IPv4Addresses": [
+      "192.0.2.43"
+    ],
+    "LastHotfixId": "KB5070001",
+    "LastHotfixDate": "2026-11-20T00:00:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-LYO-0007",
+    "Domain": "contoso.demo",
+    "Manufacturer": "Dell Inc.",
+    "Model": "Latitude 5440",
+    "SerialNumber": "DEMO007",
+    "BiosVersion": "1.18.0",
+    "OSCaption": "Microsoft Windows 10 Entreprise",
+    "OSVersion": "10.0.19045",
+    "OSBuild": "19045",
+    "OSInstallDate": "2023-04-03T09:00:00",
+    "LastBootUpTime": "2026-10-21T08:00:00",
+    "CpuName": "Intel(R) Core(TM) i5-1335U",
+    "CpuCores": 10,
+    "MemoryGB": 8,
+    "Disks": [
+      {
+        "Drive": "C:",
+        "SizeGB": 237.9,
+        "FreeGB": 61.0
+      }
+    ],
+    "IPv4Addresses": [
+      "192.0.2.107"
+    ],
+    "LastHotfixId": "KB5068001",
+    "LastHotfixDate": "2026-10-15T00:00:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-FIC-01",
+    "Domain": "contoso.demo",
+    "Manufacturer": "VMware, Inc.",
+    "Model": "VMware20,1",
+    "SerialNumber": "VMware-00 00 00 00",
+    "BiosVersion": "VMW201.00V.24006586.B64.2406042154",
+    "OSCaption": "Microsoft Windows Server 2022 Standard",
+    "OSVersion": "10.0.20348",
+    "OSBuild": "20348",
+    "OSInstallDate": "2023-01-12T14:00:00",
+    "LastBootUpTime": "2026-12-10T06:00:00",
+    "CpuName": "Intel(R) Xeon(R) Silver 4314 CPU @ 2.40GHz",
+    "CpuCores": 4,
+    "MemoryGB": 32,
+    "Disks": [
+      {
+        "Drive": "C:",
+        "SizeGB": 99.4,
+        "FreeGB": 41.8
+      },
+      {
+        "Drive": "D:",
+        "SizeGB": 2047.9,
+        "FreeGB": 81.9
+      }
+    ],
+    "IPv4Addresses": [
+      "192.0.2.10"
+    ],
+    "LastHotfixId": "KB5070002",
+    "LastHotfixDate": "2026-11-21T00:00:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "Domain": "contoso.demo",
+    "Manufacturer": "VMware, Inc.",
+    "Model": "VMware20,1",
+    "SerialNumber": "VMware-00 00 00 01",
+    "BiosVersion": "VMW201.00V.24006586.B64.2406042154",
+    "OSCaption": "Microsoft Windows Server 2019 Standard",
+    "OSVersion": "10.0.17763",
+    "OSBuild": "17763",
+    "OSInstallDate": "2022-06-01T10:00:00",
+    "LastBootUpTime": "2026-12-10T06:00:00",
+    "CpuName": "Intel(R) Xeon(R) Silver 4314 CPU @ 2.40GHz",
+    "CpuCores": 8,
+    "MemoryGB": 64,
+    "Disks": [
+      {
+        "Drive": "C:",
+        "SizeGB": 149.4,
+        "FreeGB": 52.3
+      }
+    ],
+    "IPv4Addresses": [
+      "192.0.2.20"
+    ],
+    "LastHotfixId": "KB5058001",
+    "LastHotfixDate": "2026-08-12T00:00:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0099",
+    "Domain": null,
+    "Manufacturer": null,
+    "Model": null,
+    "SerialNumber": null,
+    "BiosVersion": null,
+    "OSCaption": null,
+    "OSVersion": null,
+    "OSBuild": null,
+    "OSInstallDate": null,
+    "LastBootUpTime": null,
+    "CpuName": null,
+    "CpuCores": null,
+    "MemoryGB": null,
+    "Disks": [],
+    "IPv4Addresses": [],
+    "LastHotfixId": null,
+    "LastHotfixDate": null,
+    "Status": "Injoignable : le serveur RPC n'est pas disponible."
+  }
+]

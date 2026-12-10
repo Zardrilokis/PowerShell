@@ -1,0 +1,44 @@
+[
+  {
+    "ComputerName": "PC-PAR-0042",
+    "UserName": "CONTOSO\\julie.martin",
+    "LogonType": 2,
+    "StartTime": "2026-12-10T08:02:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "UserName": "CONTOSO\\hugo.fontaine",
+    "LogonType": 10,
+    "StartTime": "2026-12-10T08:41:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "UserName": "CONTOSO\\hugo.fontaine",
+    "LogonType": 10,
+    "StartTime": "2026-12-09T16:10:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "SRV-RDS-01",
+    "UserName": "CONTOSO\\lea.chevalier",
+    "LogonType": 10,
+    "StartTime": "2026-12-08T09:30:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-LYO-0007",
+    "UserName": "CONTOSO\\lea.chevalier",
+    "LogonType": 11,
+    "StartTime": "2026-12-10T08:15:00",
+    "Status": "OK"
+  },
+  {
+    "ComputerName": "PC-PAR-0099",
+    "UserName": null,
+    "LogonType": null,
+    "StartTime": null,
+    "Status": "Injoignable : le serveur RPC n'est pas disponible."
+  }
+]

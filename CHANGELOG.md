@@ -6,6 +6,22 @@ Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), ver
 
 ## [Non publié]
 
+## [0.2.0] - 2026-12-10
+
+### Ajouté
+- Rapports : `Export-TBReport` (Csv UTF-8 avec BOM, Html autonome avec bandeau « données
+  factices », Json, Excel si ImportExcel est installé).
+- Active Directory (lecture seule) : `Get-TBADInactiveAccount`, `Get-TBADLockout`,
+  `Get-TBADGroupMember`, `Test-TBADObjectCompliance` avec règles déclaratives
+  (`Config/Rules/ActiveDirectory.Compliance.psd1`).
+- Postes de travail (CIM, WSMan puis DCOM) : `Get-TBComputerInventory`, `Get-TBLoggedOnUser`,
+  `Get-TBLocalGroupMember`.
+- Fonctions internes : `Get-TBADObject`, `Open-TBCimSession`, `Test-TBRuleCondition`,
+  `ConvertTo-TBDateTime`, `Get-TBReferenceDate`.
+- Configuration `Demo.ReferenceDate` (date figée des démonstrations).
+- Jeux factices `ActiveDirectory.*` et `Endpoint.*`, scénarios de formation `02-AuditAD` et
+  `03-AuditPoste`, catalogue des fonctions (`docs/catalogue.md`).
+
 ## [0.1.0] - 2026-12-09
 
 ### Ajouté

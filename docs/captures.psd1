@@ -28,5 +28,40 @@
             Title   = 'Lecture filtrée des logs'
             Command = 'Write-TBLog -Message ''Utilisateur sans licence'' -Level Warning -Component ''EntraID''; Get-TBLog -MinimumLevel Info -Component ''EntraID'' | Format-Table -AutoSize'
         }
+        @{
+            Name    = '06-ad-comptes-inactifs'
+            Title   = 'AD : comptes inactifs, expirés ou à expirer'
+            Command = 'Get-TBADInactiveAccount | Format-Table SamAccountName, DaysInactive, Findings -AutoSize'
+        }
+        @{
+            Name    = '07-ad-verrouillages'
+            Title   = 'AD : verrouillages et machines sources'
+            Command = 'Get-TBADLockout | Format-Table SamAccountName, LockedOut, LockoutCount, LastLockout, Sources -AutoSize'
+        }
+        @{
+            Name    = '08-ad-membres-recursifs'
+            Title   = 'AD : membres effectifs d''un groupe sensible'
+            Command = 'Get-TBADGroupMember -Identity ''Admins du domaine'' -Recurse -WarningAction SilentlyContinue | Format-Table MemberName, ObjectClass, Depth, Via -AutoSize'
+        }
+        @{
+            Name    = '09-ad-conformite'
+            Title   = 'AD : conformité des fiches'
+            Command = 'Test-TBADObjectCompliance -MinimumSeverity Warning | Format-Table RuleId, Severity, ObjectType, Name, Title -AutoSize'
+        }
+        @{
+            Name    = '10-poste-inventaire'
+            Title   = 'Postes : inventaire et alertes'
+            Command = 'Get-TBComputerInventory | Format-Table ComputerName, Status, OSCaption, UptimeDays, MinDiskFreePercent, Alerts -AutoSize'
+        }
+        @{
+            Name    = '11-poste-sessions'
+            Title   = 'Postes : utilisateurs connectés'
+            Command = 'Get-TBLoggedOnUser | Format-Table ComputerName, UserName, SessionType, LogonTime, DurationHours -AutoSize'
+        }
+        @{
+            Name    = '12-poste-admins-locaux'
+            Title   = 'Postes : administrateurs locaux hors liste blanche'
+            Command = 'Get-TBLocalGroupMember -ExpectedMember ''*\Administrateur'', ''CONTOSO\Admins du domaine'', ''CONTOSO\GG-Admins-Postes'' | Format-Table ComputerName, Member, MemberType, Compliant -AutoSize'
+        }
     )
 }

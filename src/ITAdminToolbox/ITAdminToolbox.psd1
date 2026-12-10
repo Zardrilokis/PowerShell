@@ -2,7 +2,7 @@
     # Module racine et version (SemVer). La version pilote aussi la documentation générée
     # (docs/versions/<ModuleVersion>) : l'incrémenter à chaque release.
     RootModule           = 'ITAdminToolbox.psm1'
-    ModuleVersion        = '0.1.0'
+    ModuleVersion        = '0.2.0'
     GUID                 = '6f1d7a2e-3b8c-4f5e-9a41-2c7d8e0b5f13'
     Author               = 'Thomas'
     CompanyName          = 'Zardrilokis'
@@ -28,6 +28,14 @@
         'Write-TBLog'
         'Get-TBTrainingScenario'
         'Start-TBTraining'
+        'Export-TBReport'
+        'Get-TBADGroupMember'
+        'Get-TBADInactiveAccount'
+        'Get-TBADLockout'
+        'Test-TBADObjectCompliance'
+        'Get-TBComputerInventory'
+        'Get-TBLocalGroupMember'
+        'Get-TBLoggedOnUser'
     )
     CmdletsToExport      = @()
     VariablesToExport    = @()
@@ -35,7 +43,7 @@
 
     PrivateData          = @{
         PSData = @{
-            Tags         = @('Administration', 'Audit', 'EntraID', 'Azure', 'Exchange', 'Toolbox')
+            Tags         = @('Administration', 'Audit', 'ActiveDirectory', 'Inventory', 'EntraID', 'Azure', 'Exchange', 'Toolbox')
             LicenseUri   = 'https://github.com/Zardrilokis/PowerShell/blob/main/LICENSE'
             ProjectUri   = 'https://github.com/Zardrilokis/PowerShell'
             ReleaseNotes = 'Voir CHANGELOG.md'
