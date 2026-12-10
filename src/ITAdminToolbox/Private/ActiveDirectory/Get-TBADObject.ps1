@@ -83,7 +83,7 @@
 
     # Requête réelle : exécutée uniquement en mode Normal (Invoke-TBDataQuery).
     $liveScript = {
-        param($Type, $PropertyList, $DcServer, $Base, $Cred)
+        param($Type, $PropertyList, $DcServer, $Base, [System.Management.Automation.PSCredential]$Cred)
         if (-not (Get-Command -Name 'Get-ADUser' -ErrorAction SilentlyContinue)) {
             throw "Le module ActiveDirectory (RSAT) est requis en mode Normal. Installez les outils RSAT ou utilisez le mode Demo."
         }

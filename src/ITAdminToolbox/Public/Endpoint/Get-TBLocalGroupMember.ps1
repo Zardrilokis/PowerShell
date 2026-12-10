@@ -98,7 +98,7 @@
 
         # Interrogation réelle : exécutée uniquement en mode Normal.
         $liveScript = {
-            param($Names, $Sid, $Cred)
+            param($Names, $Sid, [System.Management.Automation.PSCredential]$Cred)
             $typeLabels = @{ Win32_UserAccount = 'Utilisateur'; Win32_Group = 'Groupe'; Win32_SystemAccount = 'Système' }
             foreach ($target in $Names) {
                 $session = $null

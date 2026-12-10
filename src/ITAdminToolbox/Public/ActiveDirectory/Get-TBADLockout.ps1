@@ -91,7 +91,7 @@
 
     # Événements 4740 du PDC : exécuté uniquement en mode Normal.
     $liveScript = {
-        param($DcServer, $Cred, $Start)
+        param($DcServer, [System.Management.Automation.PSCredential]$Cred, $Start)
         $domainQuery = @{}
         if ($DcServer) { $domainQuery['Server'] = $DcServer }
         if ($Cred -and $Cred -ne [System.Management.Automation.PSCredential]::Empty) { $domainQuery['Credential'] = $Cred }

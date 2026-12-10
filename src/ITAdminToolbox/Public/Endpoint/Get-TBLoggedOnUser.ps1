@@ -80,7 +80,7 @@
 
         # Interrogation réelle : exécutée uniquement en mode Normal.
         $liveScript = {
-            param($Names, $Cred)
+            param($Names, [System.Management.Automation.PSCredential]$Cred)
             foreach ($target in $Names) {
                 $session = $null
                 try {
