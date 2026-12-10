@@ -113,6 +113,10 @@ param(
     [string]$LogLevel = 'Info'
 )
 
+# Paramètres exposés aux fonctions internes (portée script)
+$script:AllowedValuePattern = $AllowedValuePattern
+$script:MinLogLevel = $LogLevel
+
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression
@@ -141,7 +145,7 @@ function Write-AuditLog {
         [ValidateSet('Debug', 'Info', 'Warning', 'Error')][string]$Level = 'Info',
         [string]$Component = 'Main'
     )
-    if ($script:LogLevels[$Level] -lt $script:LogLevels[$LogLevel]) { return }
+    if ($script:LogLevels[$Level] -lt $script:LogLevels[$script:MinLogLevel]) { return }
     $line = '{0:yyyy-MM-dd HH:mm:ss}|{1,-7}|{2,-8}|{3}' -f (Get-Date), $Level, $Component, $Message
     if ($script:LogFile) { Add-Content -LiteralPath $script:LogFile -Value $line -Encoding UTF8 }
     switch ($Level) {
@@ -255,7 +259,7 @@ function Find-AuditMatch {
             if ([string]::IsNullOrEmpty($value)) { continue }
             # Valeurs génériques / éditeurs autorisées
             $skip = $false
-            foreach ($a in $AllowedValuePattern) { if ($m.Value -match $a) { $skip = $true; break } }
+            foreach ($a in $script:AllowedValuePattern) { if ($m.Value -match $a) { $skip = $true; break } }
             if ($skip) { continue }
             if ($r.Type -eq 'Adresse IPv4') {
                 if ($value -match '^(127\.|0\.|255\.|192\.0\.2\.|198\.51\.100\.|203\.0\.113\.)' -or $value -match '\.0\.0\.0$' -or $value -match '^\d\.\d+\.\d+\.\d+$' -and $Text -match '(?i)version|\bv\d') { continue }
